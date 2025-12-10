@@ -1,0 +1,51 @@
+
+.app-footer {
+  width: 100%;
+  padding: 1.8rem 1rem;
+  background: var(--card-bg);
+  color: var(--text);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  margin-top: 3rem;
+  transition: var(--transition);
+
+  p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-light);
+  }
+
+  .footer-links {
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 0.4rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: var(--primary-dark);
+      }
+    }
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .app-footer {
+    padding: 1.5rem 0.8rem;
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+
+      a {
+        margin: 0;
+      }
+    }
+  }
+}

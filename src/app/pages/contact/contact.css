@@ -1,0 +1,11 @@
+.contact-container{
+    max-width: 1000px;
+        margin: 30px auto;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px
+}
+.form-group{
+    margin-bottom: 20px
+}

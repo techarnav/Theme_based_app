@@ -1,0 +1,235 @@
+/* =========================================
+   GLOBAL VARIABLES
+========================================= */
+@import './styles/themes/variables.css';
+@import './styles/themes/base.css';
+
+/* =========================================
+   GLOBAL INPUTS
+========================================= */
+input, textarea, select, .form-control {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid rgba(0,0,0,0.2);
+  border-radius: 8px;
+  background-color: var(--surface);
+  color: var(--text-color);
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus, .form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.2);
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(0,0,0,0.4);
+}
+
+/* =========================================
+   GLOBAL BUTTONS
+========================================= */
+button, .btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: 1px solid var(--primary);
+  cursor: pointer;
+  outline: none;
+  background-color: var(--primary);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease, transform 0.15s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: var(--accent);
+  color: var(--background);
+}
+
+button:active, .btn:active {
+  transform: scale(0.97);
+}
+
+button:disabled, .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Outline variant */
+.btn-outline {
+  background: transparent !important;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.btn-outline:hover {
+  background: rgba(25,118,210,0.1);
+}
+
+/* Full width */
+.btn-full { width: 100%; }
+
+/* Rounded pill */
+.btn-round { border-radius: 50px; }
+
+/* =========================================
+   GLOBAL CARDS
+========================================= */
+.card-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-color);
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.card-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.card-subtitle {
+  font-size: 15px;
+  opacity: 0.75;
+  margin-bottom: 12px;
+}
+
+.card-content {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.card-footer {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* =========================================
+   PAGE TITLES
+========================================= */
+.page-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text-color);
+  text-align: center;
+}
+
+.page-subtitle {
+  color: rgba(0,0,0,0.6);
+  font-size: 1.1rem;
+  margin: 0.5rem auto 2rem auto;
+  max-width: 700px;
+  text-align: center;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.app-footer {
+  width: 100%;
+  padding: 1.8rem 1rem;
+  background: var(--surface);
+  color: var(--text-color);
+  border-top: 1px solid rgba(0,0,0,0.1);
+  text-align: center;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.app-footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(0,0,0,0.6);
+}
+
+.footer-links {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.footer-links a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* =========================================
+   RESPONSIVE STYLES
+========================================= */
+
+/* Mobile <480px */
+@media (max-width: 480px) {
+  .card-wrapper {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .card-footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  button, .btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .page-title { font-size: 1.8rem; }
+  .page-subtitle { font-size: 1rem; }
+
+  .footer-links { flex-direction: column; gap: 6px; }
+}
+
+/* Tablet 481px - 768px */
+@media (max-width: 768px) {
+  .card-wrapper { grid-template-columns: repeat(2, 1fr); }
+  button, .btn { font-size: 15px; padding: 9px 16px; }
+  .page-title { font-size: 2rem; }
+  .page-subtitle { font-size: 1.05rem; }
+}
+
+/* Desktop 769px - 1200px */
+@media (max-width: 1200px) {
+  .card-wrapper { grid-template-columns: repeat(3, 1fr); }
+  .page-title { font-size: 2.1rem; }
+  .page-subtitle { font-size: 1.08rem; }
+}

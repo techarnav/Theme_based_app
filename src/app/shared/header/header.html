@@ -1,0 +1,21 @@
+<mat-toolbar class="app-toolbar">
+  <!-- <span class="logo">Arnav App</span> -->
+  <span class="logo"> <img src="assets/logo.png" alt="logo"></span>
+  <span class="spacer"></span>
+
+  <a mat-button routerLink="/">Home</a>
+  <a mat-button routerLink="/about">About</a>
+  <a mat-button routerLink="/services">Services</a>
+  <a mat-button routerLink="/projects">Projects</a>
+  <a mat-button routerLink="/contact">Contact</a>
+
+  <select #themeSelect class="theme-select" (change)="setTheme(themeSelect.value)">
+    <option value="light-theme">Light</option>
+    <option value="dark-theme">Dark</option>
+    <option value="custom-theme">Custom</option>
+  </select>
+
+  <button mat-icon-button (click)="toggle()">
+    <mat-icon>invert_colors</mat-icon>
+  </button>
+</mat-toolbar>

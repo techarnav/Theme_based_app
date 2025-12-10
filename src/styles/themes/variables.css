@@ -1,0 +1,27 @@
+
+/* Light theme variables */
+:root {
+--primary: #1976d2;
+--accent: #ff4081;
+--background: #ffffff;
+--surface: #ffffff;
+--text-color: #111111;
+}
+
+/* Dark theme variables */
+.dark-theme {
+--primary: #90caf9;
+--accent: #f48fb1;
+--background: #121212;
+--surface: #1e1e1e;
+--text-color: #ffffff;
+}
+
+/* Custom theme variables */
+.custom-theme {
+--primary: #4caf50;
+--accent: #ff9800;
+--background: #f5fff6;
+--surface: #ffffff;
+--text-color: #0b3b0b;
+}

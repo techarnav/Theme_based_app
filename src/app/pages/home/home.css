@@ -1,0 +1,59 @@
+.hero-slider {
+  position: relative;
+  max-width: 1200px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.slide {
+  display: none;
+  position: relative;
+  text-align: center;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.slide-content {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  color: white;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+.slide-content h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.slide-content p {
+  font-size: 18px;
+}
+
+button.prev, button.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+button.prev:hover, button.next:hover {
+  background-color: rgba(0,0,0,0.7);
+}
+
+button.prev { left: 10px; }
+button.next { right: 10px; }
